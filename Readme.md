@@ -49,7 +49,6 @@ Interested in Software Development, Web Development, AI & Data Science, and Game
 ## 📊 GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gimmenoto&show_icons=true&hide_border=true" height="170" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=Gimmenoto&hide_border=true" height="170" alt="GitHub Streak" />
 </p>
 
