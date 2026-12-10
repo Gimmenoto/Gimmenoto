@@ -36,7 +36,6 @@ Interested in Software Development, Web Development, AI & Data Science, and Game
 ### AI & Data Science
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="48" height="48" alt="OpenCV" />
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
   <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" height="48" alt="Scikit-learn" />
