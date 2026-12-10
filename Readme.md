@@ -25,7 +25,6 @@ Interested in Software Development, Web Development, AI & Data Science, and Game
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg" width="48" height="48" alt="MariaDB" />
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="48" height="48" alt="Microsoft SQL Server" />
 </p>
 
 ### Tools & Platforms
