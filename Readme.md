@@ -11,7 +11,7 @@ Interested in Software Development, Web Development, AI & Data Science, and Game
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,php,python,ruby,bash,lua" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,php,python,ruby,bash,luau" />
 </p>
 
 ### Frontend & Backend
@@ -23,7 +23,7 @@ Interested in Software Development, Web Development, AI & Data Science, and Game
 ### Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sqlite" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mariadb/mariadb-original.svg" width="48" height="48" alt="MariaDB" />
 </p>
 
