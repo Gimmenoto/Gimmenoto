@@ -11,7 +11,7 @@ Interested in Software Development, Web Development, AI & Data Science, and Game
 ### Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,php,python,ruby,bash,luau" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,php,python,ruby,bash" />   <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat&logo=roblox&logoColor=white" height="48" alt="Luau" /> </p>
 </p>
 
 ### Frontend & Backend
